@@ -1,0 +1,8 @@
+{
+  "name": "HDB BTO Defect & Renovation Checklist Maker",
+  "description": "Customize flat type, OCS rooms, defect logs & reno stages in a 100% vector printable HDB BTO checklist pack.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
